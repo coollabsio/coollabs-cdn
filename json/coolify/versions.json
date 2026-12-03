@@ -7,11 +7,11 @@
             "version": "1.0.19"
         },
         "sentinel": {
-            "version": "1.1.5"
+            "version": "1.1.10"
         },
         "sentinel-host": {
-            "version": "1.1.5",
-            "digest": "sha256:05530359731cc5e9aaa05cd85749945e2e6d414c0e36b95f8a17c4adb6ab13b4"
+            "version": "1.1.10",
+            "digest": "sha256:9a0fd0d521bae6d5dd8f96dccf335272bced986de3d5b71e39c83c4aba280271"
         },
         "traefik": {
             "v3.8": "3.8.0",
@@ -34,11 +34,11 @@
             "version": "1.0.19"
         },
         "sentinel": {
-            "version": "1.1.5"
+            "version": "1.1.10"
         },
         "sentinel-host": {
-            "version": "1.1.5",
-            "digest": "sha256:05530359731cc5e9aaa05cd85749945e2e6d414c0e36b95f8a17c4adb6ab13b4"
+            "version": "1.1.10",
+            "digest": "sha256:9a0fd0d521bae6d5dd8f96dccf335272bced986de3d5b71e39c83c4aba280271"
         },
         "traefik": {
             "v3.8": "3.8.0",
@@ -61,11 +61,11 @@
             "version": "1.0.19"
         },
         "sentinel": {
-            "version": "1.1.5"
+            "version": "1.1.10"
         },
         "sentinel-host": {
-            "version": "1.1.5",
-            "digest": "sha256:05530359731cc5e9aaa05cd85749945e2e6d414c0e36b95f8a17c4adb6ab13b4"
+            "version": "1.1.10",
+            "digest": "sha256:9a0fd0d521bae6d5dd8f96dccf335272bced986de3d5b71e39c83c4aba280271"
         },
         "traefik": {
             "v3.8": "3.8.0",
@@ -88,11 +88,11 @@
             "version": "1.0.19"
         },
         "sentinel": {
-            "version": "1.1.5"
+            "version": "1.1.10"
         },
         "sentinel-host": {
-            "version": "1.1.5",
-            "digest": "sha256:05530359731cc5e9aaa05cd85749945e2e6d414c0e36b95f8a17c4adb6ab13b4"
+            "version": "1.1.10",
+            "digest": "sha256:9a0fd0d521bae6d5dd8f96dccf335272bced986de3d5b71e39c83c4aba280271"
         }
     },
     "traefik": {
