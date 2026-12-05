@@ -162,22 +162,6 @@
         }
       },
       {
-        "name": "ByteBase",
-        "url": "https://www.bytebase.com",
-        "description": "Database CI/CD and Security at Scale",
-        "tier": "big",
-        "image": {
-          "key": "bytebase-white.svg",
-          "path": "/sponsors/bytebase-white.svg",
-          "url": "https://cdn.coollabs.io/sponsors/bytebase-white.svg",
-          "docs": {
-            "key": "bytebase.png",
-            "path": "/docs-sponsors/bytebase.png",
-            "url": "https://cdn.coollabs.io/docs-sponsors/bytebase.png"
-          }
-        }
-      },
-      {
         "name": "Ramnode",
         "url": "https://ramnode.com/",
         "description": "High Performance Cloud VPS Hosting",
