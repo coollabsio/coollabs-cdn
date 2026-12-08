@@ -162,21 +162,6 @@
         }
       },
       {
-        "name": "Ramnode",
-        "url": "https://ramnode.com/",
-        "description": "High Performance Cloud VPS Hosting",
-        "tier": "big",
-        "image": {
-          "key": "ramnode.png",
-          "path": "/sponsors/ramnode.png",
-          "url": "https://cdn.coollabs.io/sponsors/ramnode.png",
-          "docs": {
-            "path": "/docs-sponsors/ramnode.png",
-            "url": "https://cdn.coollabs.io/docs-sponsors/ramnode.png"
-          }
-        }
-      },
-      {
         "name": "23M",
         "url": "https://23m.com",
         "description": "Your experts for high-availability hosting solutions!",
