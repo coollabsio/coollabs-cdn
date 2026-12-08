@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-12-08",
   "sources": {
     "repository": "coollabsio/coollabs-cdn",
     "landing": "coollabsio/coolify.io",
@@ -1123,6 +1123,28 @@
         "_comment": "$40 sponsor (GitHub: pckt-sh)",
         "image": {
           "url": "https://github.com/pckt-sh.png"
+        }
+      },
+      {
+        "name": "BlogSEO",
+        "url": "https://www.blogseo.io",
+        "description": "BlogSEO",
+        "tier": "small",
+        "_comment": "$40 sponsor",
+        "image": {
+          "key": "blogseo.png",
+          "path": "/sponsors/blogseo.png",
+          "url": "https://cdn.coollabs.io/sponsors/blogseo.png"
+        }
+      },
+      {
+        "name": "Innovapps",
+        "url": "https://www.innovapps.de",
+        "description": "Innovapps",
+        "tier": "small",
+        "_comment": "$40 sponsor (GitHub: Innovapps-de)",
+        "image": {
+          "url": "https://github.com/Innovapps-de.png"
         }
       }
     ]
