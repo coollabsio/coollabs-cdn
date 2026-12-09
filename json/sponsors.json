@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-09",
   "sources": {
     "repository": "coollabsio/coollabs-cdn",
     "landing": "coollabsio/coolify.io",
@@ -1130,6 +1130,18 @@
         "_comment": "$40 sponsor (GitHub: Innovapps-de)",
         "image": {
           "url": "https://github.com/Innovapps-de.png"
+        }
+      },
+      {
+        "name": "Hetscale",
+        "url": "https://hetscale.com/go/coolify?utm_source=coolify.io&utm_medium=sponsor",
+        "description": "Hetscale",
+        "tier": "small",
+        "_comment": "$40 sponsor",
+        "image": {
+          "key": "hetscale.svg",
+          "path": "/sponsors/hetscale.svg",
+          "url": "https://cdn.coollabs.io/sponsors/hetscale.svg"
         }
       }
     ]
