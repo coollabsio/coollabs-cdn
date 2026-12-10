@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "sources": {
     "repository": "coollabsio/coollabs-cdn",
     "landing": "coollabsio/coolify.io",
@@ -1132,6 +1132,18 @@
           "key": "hetscale.svg",
           "path": "/sponsors/hetscale.svg",
           "url": "https://cdn.coollabs.io/sponsors/hetscale.svg"
+        }
+      },
+      {
+        "name": "n8n",
+        "url": "https://n8n.io/?utm_source=coolify.io",
+        "description": "Workflow automation platform",
+        "tier": "small",
+        "_comment": "$100 sponsor (small logo tier, $40-$199)",
+        "image": {
+          "key": "n8n.jpg",
+          "path": "/sponsors/n8n.jpg",
+          "url": "https://cdn.coollabs.io/sponsors/n8n.jpg"
         }
       }
     ]
