@@ -1091,16 +1091,6 @@
         }
       },
       {
-        "name": "vaultbase.sh",
-        "url": "https://github.com/vaultbase-sh",
-        "description": "vaultbase.sh",
-        "tier": "small",
-        "_comment": "$40 sponsor (GitHub: vaultbase-sh)",
-        "image": {
-          "url": "https://github.com/vaultbase-sh.png"
-        }
-      },
-      {
         "name": "pckt.sh",
         "url": "https://github.com/pckt-sh",
         "description": "pckt.sh",
