@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "sources": {
     "repository": "coollabsio/coollabs-cdn",
     "landing": "coollabsio/coolify.io",
@@ -1144,6 +1144,18 @@
           "key": "n8n.jpg",
           "path": "/sponsors/n8n.jpg",
           "url": "https://cdn.coollabs.io/sponsors/n8n.jpg"
+        }
+      },
+      {
+        "name": "Wright Agency",
+        "url": "https://wrightagency.co/?utm_source=coolify.io",
+        "description": "Fort Worth web design for service businesses",
+        "tier": "small",
+        "_comment": "$40 sponsor",
+        "image": {
+          "key": "wrightagency.png",
+          "path": "/sponsors/wrightagency.png",
+          "url": "https://cdn.coollabs.io/sponsors/wrightagency.png"
         }
       }
     ]
