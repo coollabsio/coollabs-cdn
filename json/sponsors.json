@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-16",
   "sources": {
     "repository": "coollabsio/coollabs-cdn",
     "landing": "coollabsio/coolify.io",
@@ -1156,6 +1156,18 @@
           "key": "wrightagency.png",
           "path": "/sponsors/wrightagency.png",
           "url": "https://cdn.coollabs.io/sponsors/wrightagency.png"
+        }
+      },
+      {
+        "name": "Dawarich",
+        "url": "https://dawarich.app/?utm_source=coolify.io",
+        "description": "Open-source, private location history app",
+        "tier": "small",
+        "_comment": "$40 sponsor, added by https://github.com/Freika",
+        "image": {
+          "key": "dawarich.png",
+          "path": "/sponsors/dawarich.png",
+          "url": "https://cdn.coollabs.io/sponsors/dawarich.png"
         }
       }
     ]
