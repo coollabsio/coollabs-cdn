@@ -96,11 +96,11 @@
     "body": "> [!IMPORTANT]\r\n> This release fixes multiple critical CVEs in dependencies that Coolify uses. Update immediately.\r\n\r\n> [!NOTE]\r\n> These vulnerabilities are in PHP, nginx, Node.js and other upstream dependencies, not in Coolify itself.\r\n\r\n## Security\r\n\r\n- Updated the bundled DOMPurify to 3.5.1\r\n  - DOMPurify cleans the HTML of toast notifications and of the resource descriptions on the `Choose a resource` page\r\n- Updated the dependencies of the Coolify image\r\n  - `serversideup/php` from `v5.2.2` to `v5.2.8`\r\n  - `PHP` from `8.4.28` to `8.4.29` ([CVE-2026-128988](https://www.cve.org/CVERecord?id=CVE-2026-128988) and [14 more](https://www.php.net/ChangeLog-8.php#8.4.29))\r\n  - `nginx` from `1.31.10` to `1.31.11` ([CVE-2026-137663](https://www.cve.org/CVERecord?id=CVE-2026-137663) and [5 more](https://nginx.org/en/security_advisories.html))\r\n  - `Node.js` from `24.22.3` to `24.24.0` ([CVE-2026-143941](https://www.cve.org/CVERecord?id=CVE-2026-143941) and [15 more](https://github.com/nodejs/node/releases/tag/v24.24.0))\r\n  - `cloudflared` from `2026.11.2` to `2026.12.1`\r\n- Updated the PHP dependencies of Coolify\r\n  - `laravel/framework` from `12.74.0` to `12.77.0`\r\n  - `symfony` components to `7.4.27` and `8.1.15` ([CVE-2026-149628](https://www.cve.org/CVERecord?id=CVE-2026-149628) and [39 more](https://symfony.com/blog/category/security-advisories))\r\n  - `guzzlehttp/guzzle` from `7.17.0` to `7.19.1`\r\n  - `league/commonmark` from `2.10.8` to `2.10.14`\r\n  - `web-auth/webauthn-lib` from `5.3.17` to `5.3.19`\r\n\r\n## Fixed\r\n\r\n- Opened links in notifications in the same tab instead of a new tab",
     "reactions": {
       "url": "https://api.github.com/repos/coollabsio/coolify/releases/486618138/reactions",
-      "total_count": 11,
+      "total_count": 13,
       "+1": 0,
       "-1": 0,
       "laugh": 0,
-      "hooray": 4,
+      "hooray": 6,
       "confused": 0,
       "heart": 0,
       "rocket": 6,
