@@ -55,7 +55,7 @@
     },
     "nightly": {
         "coolify": {
-            "version": "4.8.0-rc.2.20261222.2"
+            "version": "4.8.0-rc.2.20261223.1"
         },
         "helper": {
             "version": "1.0.19"
