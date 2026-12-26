@@ -616,15 +616,15 @@
         }
       },
       {
-        "name": "Groundmail",
-        "url": "https://groundmail.dev/lp/coolify/?utm_source=github&utm_medium=readme&utm_campaign=coollabsio-coolify",
-        "description": "Email API and SMTP relay for the apps you deploy",
+        "name": "Groundbox",
+        "url": "https://groundbox.dev/?utm_source=github&utm_medium=readme&utm_campaign=coollabsio-coolify",
+        "description": "GitHub Actions runners and sandboxes for coding agents",
         "tier": "big",
         "_comment": "$200 sponsor",
         "image": {
-          "key": "groundmail.png",
-          "path": "/sponsors/groundmail.png",
-          "url": "https://cdn.coollabs.io/sponsors/groundmail.png"
+          "key": "groundbox.svg",
+          "path": "/sponsors/groundbox.svg",
+          "url": "https://cdn.coollabs.io/sponsors/groundbox.svg"
         }
       }
     ],
