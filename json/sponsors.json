@@ -429,22 +429,6 @@
         }
       },
       {
-        "name": "Darweb",
-        "url": "https://darweb.nl/?ref=coolify.io&utm_source=coolify.io",
-        "description": "Design. Develop. Deliver. Specialized in 3D CPQ Solutions for eCommerce.",
-        "tier": "big",
-        "image": {
-          "key": "darweb.svg",
-          "path": "/sponsors/darweb.svg",
-          "url": "https://cdn.coollabs.io/sponsors/darweb.svg",
-          "docs": {
-            "key": "darweb.webp",
-            "path": "/docs-sponsors/darweb.webp",
-            "url": "https://cdn.coollabs.io/docs-sponsors/darweb.webp"
-          }
-        }
-      },
-      {
         "name": "Hostinger",
         "url": "https://www.hostinger.com/vps/coolify-hosting",
         "description": "Web hosting and VPS solutions",
